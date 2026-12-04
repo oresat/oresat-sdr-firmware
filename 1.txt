@@ -1,0 +1,17 @@
+tx_baseband.v  (top) 
+	The framer and QPSK transmitter have been connected. Used when testing starting from payload bytes
+
+qpsk_frame_tx.v
+	Starting from the complete frame, insert synchronization fields, repeat encoding, and output signed I/Q
+
+qpsk_frame_rx.v
+	Detect synchronization, decode and output frames, while reporting copy inconsistency and buffer overflow
+
+uslp_framer.v
+	Encapsulate 4 payload bytes into a 15 byte test frame to generate CRC-16
+
+tb_qpsk_channel.v
+	Modulation and demodulation self-test, starting from a 15 byte frame, checks TX symbol by symbol, and then checks RX byte by byte
+
+tb_uslp_framer.v
+	Test the framer
