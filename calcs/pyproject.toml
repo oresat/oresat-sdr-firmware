@@ -1,0 +1,24 @@
+[project]
+name = "calcs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "erfi-x2", email = "202001044+erfi-x2@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "marimo>=0.26.1",
+]
+
+[project.scripts]
+calcs = "calcs:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.ruff.lint]
+ignore = [
+ "PLR1711" #marimo uses return statements for cells
+]
