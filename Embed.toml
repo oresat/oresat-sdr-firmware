@@ -1,0 +1,14 @@
+[default.general]
+chip = "STM32U545RE"
+
+[with_rtt.rtt]
+enabled = true
+
+[with_gdb]
+flashing.read_flasher_rtt = true
+flashing.do_chip_erase = true
+gdb.enabled = true
+gdb.gdb_connection_string = "127.0.0.1:1337"
+reset.enabled = true
+reset.halt_afterwards = true
+
